@@ -1,7 +1,7 @@
 # L80-M39モジュールの仕様
 
 ## 参考
-+ 
++ https://www.mouser.jp/ProductDetail/Quectel/L80-M39?qs=GedFDFLaBXEPqYfo45AE6g%3D%3D
 + 
 
 ## 諸元
